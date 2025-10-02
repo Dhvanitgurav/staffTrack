@@ -1,0 +1,46 @@
+.form-wrapper {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #e0f0ff, #f8faff);
+  padding: 40px;
+}
+
+.card {
+  border-radius: 15px;
+  max-width: 900px;
+  width: 100%;
+}
+
+.card-title {
+  font-size: 1.8rem;
+}
+
+.form-label {
+  font-size: 0.9rem;
+  color: #333;
+}
+
+.form-control {
+  border-radius: 8px;
+  padding: 10px 12px;
+  transition: 0.3s;
+}
+
+.form-control:focus {
+  border-color: #2575fc;
+  box-shadow: 0 0 0 0.2rem rgba(37, 117, 252, 0.25);
+}
+
+.btn-gradient {
+  background: linear-gradient(90deg, #2575fc, #6a11cb);
+  border: none;
+  color: white;
+  font-weight: 600;
+  padding: 12px;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.btn-gradient:hover {
+  opacity: 0.9;
+  transform: translateY(-2px);
+}

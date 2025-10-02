@@ -1,0 +1,41 @@
+.empl-card {
+  max-width: 900px;       
+  margin: 80px auto 40px; 
+  display: flex;
+  flex-direction:column;
+  gap: 30px;             
+}
+
+.empl-card .card {
+  border-radius: 12px;
+  padding: 30px 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.empl-card .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.empl-card h2, .empl-card h5 {
+  margin-bottom: 15px;
+}
+
+.empl-card p {
+  font-size: 1rem;
+  color: #555;
+}
+/* Home.css */
+.home-bg {
+  background-image: url('../../assets/employee.jpg'); /* your img path */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+

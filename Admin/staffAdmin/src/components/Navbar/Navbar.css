@@ -1,0 +1,18 @@
+     .navbar-gradient {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+
+            /* Logo styles */
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+        .custom-navbar {
+height: 4rem;
+display: flex;
+align-items: center;
+        }
+        .navbar-brand {
+            max-height: 2.5rem;
+            width: auto;
+        }

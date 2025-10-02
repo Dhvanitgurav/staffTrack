@@ -1,0 +1,9 @@
+.table td{
+vertical-align: middle;
+}
+.input-group{
+    padding-bottom: 1rem;
+}
+table {
+  width: 100% !important;
+}
